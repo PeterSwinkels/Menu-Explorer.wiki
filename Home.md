@@ -1,0 +1,1 @@
+This program is intended for programs that use GDI based menu's. Program's ported to Windows (from Linux) for example that come with their own GUI or legacy software (MS-DOS for example) are unlikely to have any menu's detectable by this program other than the system menu in their top level (main) window.
